@@ -151,3 +151,4 @@ Jika backend dijalankan dengan `AUTO_SEED=true`, Anda dapat login menggunakan:
 - **Password:** `admin123`
 
 Atau buat akun baru langsung melalui halaman `/register`.
+
